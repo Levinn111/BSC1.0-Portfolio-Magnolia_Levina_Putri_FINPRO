@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LogicLens Portfolio - Computer Science student blending logic and visual creativity.">
+
+    <title>LogicLens | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="header">
+    <nav class="nav container">
+        <a href="#home" class="logo">Portfolio</a>
+
+        <ul class="nav__menu" id="nav-menu">
+            <li><a href="#home" class="nav__link">Home</a></li>
+            <li><a href="#about" class="nav__link">About</a></li>
+            <li><a href="#projects" class="nav__link">Projects</a></li>
+            <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+
+        <div class="nav__controls">
+            <button id="theme-toggle" aria-label="Toggle theme">
+                <i class="fas fa-sun"></i>
+            </button>
+
+            <button id="hamburger-menu" class="hamburger" aria-label="Open navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+<section id="home" class="hero">
+    <div class="hero__content container">
+        <h1>Magnolia Levina Putri</h1>
+        <p>
+            Digital Business Innovation students who are highly curious about frontend development
+            and building meaningful digital solutions.
+        </p>
+        <a href="#projects" class="btn-primary">Explore My Work</a>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <div class="about__container container">
+
+        <figure class="about__image">
+            <img src="assest/profile.jpg" alt="Profile picture">
+            <figcaption>Front End Developer Based in Malang</figcaption>
+        </figure>
+
+        <div class="about__content">
+            <h3>About Me</h3>
+            <p>
+               I am a Digital Business and Innovation student with a keen interest and curiosity in frontend development and digital products. 
+               My academic background has shaped my strategic and structured way of thinking in understanding how technology and business are interconnected to create relevant solutions. 
+               My interest in the world of frontend has led me to continuously explore how an idea can be transformed into an intuitive and user-friendly digital experience. 
+            </p>
+            <p>
+               I have participated in several mentoring sessions and training programs in website development, which have further strengthened my understanding of structure, workflow, and best practices in web development. 
+               I enjoy the process of transforming concepts into targeted digital solutions using HTML, CSS, and JavaScript, while continuously developing my ability to understand modern web trends and technologies. 
+               I enjoy transforming ideas into structured digital solutions using HTML, CSS, and JavaScript while continuously learning modern web technologies.
+            </p>
+ 
+            </p>
+            <a href="assest/CVMagnolia-Levina-Putri.pdf" class="btn-primary" download>
+                Download Resume
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="projects">
+    <div class="container">
+        <h3>Featured Projects</h3>
+
+        <div class="projects-grid">
+
+            <!-- Project 1 -->
+            <article class="project-card">
+                <div class="project-card__content">
+                    <h4>Java Calculator</h4>
+                    <p>Focused on logic structure, arithmetic computation, and error handling.</p>
+
+                    <ul class="project-card__tech">
+                        <li>Java</li>
+                        <li>Logic</li>
+                        <li>Error Handling</li>
+                    </ul>
+
+                    <div class="project-card__buttons">
+                        <a href="#" target="_blank" class="btn-outline">Live Demo</a>
+                        <a href="#" target="_blank" class="btn-primary">View Code</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card">
+                <div class="project-card__content">
+                    <h4>Python To-Do List</h4>
+                    <p>Built to explore workflow efficiency and user interaction logic.</p>
+
+                    <ul class="project-card__tech">
+                        <li>Python</li>
+                        <li>State Management</li>
+                        <li>Workflow</li>
+                    </ul>
+
+                    <div class="project-card__buttons">
+                        <a href="#" target="_blank" class="btn-outline">Live Demo</a>
+                        <a href="#" target="_blank" class="btn-primary">View Code</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card">
+                <div class="project-card__content">
+                    <h4>Editorial Blog Template</h4>
+                    <p>Responsive layout emphasizing typography hierarchy and spacing.</p>
+
+                    <ul class="project-card__tech">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>Responsive</li>
+                    </ul>
+
+                    <div class="project-card__buttons">
+                        <a href="#" target="_blank" class="btn-outline">Live Demo</a>
+                        <a href="#" target="_blank" class="btn-primary">View Code</a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="contact">
+    <div class="container">
+        <h3>Let’s Collaborate</h3>
+
+        <form>
+            <label for="name">Name</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" required></textarea>
+
+            <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+    </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <div class="container">
+        <p>© 2026 LogicLens. All rights reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>
